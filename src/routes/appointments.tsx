@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 
 export const Route = createFileRoute("/appointments")({
-  head: () => ({ meta: [{ title: "Appointment Center — VisionFlow AI" }, { name: "description", content: "Enterprise scheduling: create, update, cancel, and reschedule appointments with AI assistance." }] }),
+  head: () => ({ meta: [{ title: "Appointment Center — VisionFlow Ops AI" }, { name: "description", content: "Enterprise scheduling: create, update, cancel, and reschedule appointments with AI assistance." }] }),
   component: Appointments,
 });
 

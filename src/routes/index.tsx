@@ -39,7 +39,7 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Operations Dashboard — VisionFlow AI" },
+      { title: "Operations Dashboard — VisionFlow Ops AI" },
       { name: "description", content: "Executive operations center for healthcare automation: KPIs, agent activity, and workflow performance." },
     ],
   }),

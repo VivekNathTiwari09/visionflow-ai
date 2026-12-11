@@ -8,7 +8,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Search, Plus, ShieldCheck, Calendar, Activity, Phone, Mail } from "lucide-react";
 
 export const Route = createFileRoute("/patients")({
-  head: () => ({ meta: [{ title: "Patient Operations — VisionFlow AI" }, { name: "description", content: "Search patients, view profiles, history, and verification status across the network." }] }),
+  head: () => ({ meta: [{ title: "Patient Operations — VisionFlow Ops AI" }, { name: "description", content: "Search patients, view profiles, history, and verification status across the network." }] }),
   component: Patients,
 });
 

@@ -78,10 +78,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "VisionFlow AI — Healthcare Operations Agent Platform" },
+      { title: "VisionFlow Ops AI — Healthcare Operations Agent Platform" },
       { name: "description", content: "Enterprise AI agent platform that automates healthcare operations across appointments, patient data, and insurance verification." },
-      { name: "author", content: "VisionFlow AI" },
-      { property: "og:title", content: "VisionFlow AI — Healthcare Operations Agent" },
+      { name: "author", content: "VisionFlow Ops AI" },
+      { property: "og:title", content: "VisionFlow Ops AI — Healthcare Operations Agent" },
       { property: "og:description", content: "Enterprise AI agent platform automating healthcare workflows end-to-end." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

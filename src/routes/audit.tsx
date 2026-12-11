@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Search, Filter, Download } from "lucide-react";
 
 export const Route = createFileRoute("/audit")({
-  head: () => ({ meta: [{ title: "Audit Logs — VisionFlow AI" }, { name: "description", content: "Enterprise audit trail of every user action, agent execution, and API call." }] }),
+  head: () => ({ meta: [{ title: "Audit Logs — VisionFlow Ops AI" }, { name: "description", content: "Enterprise audit trail of every user action, agent execution, and API call." }] }),
   component: Audit,
 });
 

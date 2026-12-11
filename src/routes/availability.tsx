@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Users, Clock, TrendingUp, Plus } from "lucide-react";
 
 export const Route = createFileRoute("/availability")({
-  head: () => ({ meta: [{ title: "Availability Center — VisionFlow AI" }, { name: "description", content: "Doctor availability, time slots, and resource utilization across the health system." }] }),
+  head: () => ({ meta: [{ title: "Availability Center — VisionFlow Ops AI" }, { name: "description", content: "Doctor availability, time slots, and resource utilization across the health system." }] }),
   component: Availability,
 });
 

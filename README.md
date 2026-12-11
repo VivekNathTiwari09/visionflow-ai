@@ -1,4 +1,4 @@
-# VisionFlow AI (`visionflow-ai`)
+# VisionFlow Ops AI (`visionflow-ops-ai`)
 
 Enterprise AI agent platform that automates healthcare operations across document vision extraction, appointment scheduling, patient data sync, and insurance verification.
 
@@ -18,7 +18,7 @@ Enterprise AI agent platform that automates healthcare operations across documen
 ## Project Structure
 
 ```text
-visionflow-ai/
+visionflow-ops-ai/
 ├── .env.example                 # Environment variable template
 ├── package.json                 # Dependencies and scripts
 ├── vite.config.ts               # Vite + TanStack Start + Nitro configuration

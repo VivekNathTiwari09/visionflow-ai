@@ -24,7 +24,7 @@ import { Progress } from "@/components/ui/progress";
 export const Route = createFileRoute("/vision-agent")({
   head: () => ({
     meta: [
-      { title: "Vision Agent Workspace — VisionFlow AI" },
+      { title: "Vision Agent Workspace — VisionFlow Ops AI" },
       { name: "description", content: "Capture screens, extract structured healthcare data, detect intent, and orchestrate API actions with the Vision Agent." },
     ],
   }),

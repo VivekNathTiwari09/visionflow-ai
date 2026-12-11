@@ -8,7 +8,7 @@ import { Switch } from "@/components/ui/switch";
 import { Badge } from "@/components/ui/badge";
 
 export const Route = createFileRoute("/settings")({
-  head: () => ({ meta: [{ title: "Settings — VisionFlow AI" }, { name: "description", content: "Organization, agent, security, and compliance settings." }] }),
+  head: () => ({ meta: [{ title: "Settings — VisionFlow Ops AI" }, { name: "description", content: "Organization, agent, security, and compliance settings." }] }),
   component: SettingsPage,
 });
 

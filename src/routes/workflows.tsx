@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Eye, Brain, CalendarPlus, Users, ShieldCheck, Bell, GitBranch, CheckCircle2, Plus, Play } from "lucide-react";
 
 export const Route = createFileRoute("/workflows")({
-  head: () => ({ meta: [{ title: "Workflow Automation — VisionFlow AI" }, { name: "description", content: "Visual workflow builder for orchestrating healthcare automation across vision, intent, and APIs." }] }),
+  head: () => ({ meta: [{ title: "Workflow Automation — VisionFlow Ops AI" }, { name: "description", content: "Visual workflow builder for orchestrating healthcare automation across vision, intent, and APIs." }] }),
   component: Workflows,
 });
 

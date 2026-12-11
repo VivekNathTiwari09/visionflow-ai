@@ -6,7 +6,7 @@ import { Activity, CheckCircle2, AlertTriangle, Clock, Zap } from "lucide-react"
 import { Area, AreaChart, CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 
 export const Route = createFileRoute("/monitoring")({
-  head: () => ({ meta: [{ title: "Agent Monitoring — VisionFlow AI" }, { name: "description", content: "Enterprise observability: agent health, throughput, errors, and live workflow telemetry." }] }),
+  head: () => ({ meta: [{ title: "Agent Monitoring — VisionFlow Ops AI" }, { name: "description", content: "Enterprise observability: agent health, throughput, errors, and live workflow telemetry." }] }),
   component: Monitoring,
 });
 

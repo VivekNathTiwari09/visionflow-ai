@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { ShieldCheck, CheckCircle2, XCircle, Clock, FileText, Plus } from "lucide-react";
 
 export const Route = createFileRoute("/insurance")({
-  head: () => ({ meta: [{ title: "Insurance Verification — VisionFlow AI" }, { name: "description", content: "Real-time eligibility verification, coverage details, and claims status." }] }),
+  head: () => ({ meta: [{ title: "Insurance Verification — VisionFlow Ops AI" }, { name: "description", content: "Real-time eligibility verification, coverage details, and claims status." }] }),
   component: Insurance,
 });
 

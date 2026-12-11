@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { CalendarPlus, Users, ShieldCheck, Bell, Calendar, Building2, Receipt, Plus, Settings } from "lucide-react";
 
 export const Route = createFileRoute("/integrations")({
-  head: () => ({ meta: [{ title: "API Integrations — VisionFlow AI" }, { name: "description", content: "Connected services, health, and request volume across the healthcare API surface." }] }),
+  head: () => ({ meta: [{ title: "API Integrations — VisionFlow Ops AI" }, { name: "description", content: "Connected services, health, and request volume across the healthcare API surface." }] }),
   component: Integrations,
 });
 

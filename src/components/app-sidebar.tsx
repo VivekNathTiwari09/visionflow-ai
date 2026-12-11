@@ -94,7 +94,7 @@ export function AppSidebar() {
         {!collapsed && (
           <div className="flex flex-col leading-tight">
             <span className="text-sm font-semibold tracking-tight">VisionFlow</span>
-            <span className="text-[10px] text-muted-foreground font-medium tracking-wider uppercase">AI Operations</span>
+            <span className="text-[10px] text-muted-foreground font-medium tracking-wider uppercase">Ops AI</span>
           </div>
         )}
       </SidebarHeader>
